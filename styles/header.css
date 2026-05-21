@@ -1,0 +1,239 @@
+.header {
+    height: 55px;
+    display: flex;
+    flex-direction: row;
+    position: fixed;
+    background-color: white;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+    justify-content: space-between;
+    border-bottom: 1px solid rgb(207, 205, 205);
+}
+
+
+
+.left-sec {
+    display: flex;
+    align-items: center;
+}
+
+.amburger-menu {
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+.youtubelogo {
+    height: 20px;
+    cursor: pointer;
+}
+
+.mid-sec {
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+
+}
+
+
+
+.searchbar {
+    height: 36px;
+    flex: 1;
+    padding-left: 10px;
+    font-size: 16px;
+    border: 1px solid gray;
+    border-radius: 2px;
+    width: 0;
+    margin-left: -1px;
+
+}
+
+
+.searchbar::placeholder {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    padding: 5px;
+}
+
+.searchbutton {
+    height: 37px;
+    width: 60px;
+    margin-right: 10px;
+    position: relative;
+    cursor: pointer;
+}
+
+.tooltipsearch {
+    position: absolute;
+    background-color: gray;
+    color: white;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom: -35px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.15s;
+    white-space: nowrap;
+}
+
+
+.searchbutton:hover .tooltipsearch{
+    opacity: 1;
+}
+.searchicon {
+    height: 26px;
+    margin-top: 4px;
+}
+
+.voicebutton {
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+    border: none;
+     position: relative;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.voiesearch{
+    position: absolute;
+    background-color: gray;
+    color: white;
+    width: fit-content;
+    padding-left: 8px;
+    padding-right: 8px;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    border-radius: 2px;
+    font-size: 12px;
+    bottom: -35px;
+    opacity: 0;
+    transition: opacity 0.15s;
+    pointer-events: none;
+    white-space: nowrap; 
+    
+}
+
+.voicebutton:hover .voiesearch{
+    opacity: 1;
+}
+
+.searchicon {
+    height: 24px;
+    margin-top: 4px;
+    cursor: pointer;
+}
+
+.mid-sec {
+  flex: 1;
+  min-width: 120px;
+}
+.searchbar {
+  flex: 1;
+  min-width: 80px;
+}
+
+.right-sec {
+    width: 180px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.right-sec-first {
+    height: 24px;
+    position: relative;
+}
+
+.uploadicon{
+     position: absolute;
+     cursor: pointer;
+}
+
+.right-sec-second {
+    height: 24px;
+    cursor: pointer;
+}
+
+.right-sec-third {
+    height: 24px;
+    cursor: pointer;
+}
+
+.noticointainer {
+    position: relative;
+}
+
+.uploadicon{
+    position: relative;
+}
+
+.massagesnoti {
+    position: absolute;
+    background-color: red;
+    top: 0;
+    right: 0;
+    font-size: 10px;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.uploadicon:hover .voiesearch{
+    opacity: 1;
+}
+.right-sec-fourth {
+    height: 32px;
+    width: 32px;
+    border-radius: 16px;
+}
+
+.youtubeapps123:hover .voiesearch{
+   opacity: 1;
+}
+
+.noticointainer:hover .voiesearch{
+    opacity: 1;
+}
+
+.right-sec-fourth{
+    cursor: pointer;
+}
+
+
+@media (max-width: 600px) {
+  .mid-sec {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+  .searchbutton, .voicebutton {
+    display: none;
+  }
+}
+
+
+/*  */
+
+
+
+
